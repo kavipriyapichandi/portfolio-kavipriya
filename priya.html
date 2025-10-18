@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kavipriya P — Portfolio</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    /* ====== MODERN LIGHT GRADIENT THEME ====== */
+    :root {
+      --primary: #6a5acd;
+      --secondary: #00bfff;
+      --bg: linear-gradient(135deg, #f6f7ff, #e8f0ff);
+      --text: #333;
+      --muted: #555;
+      --white: #fff;
+      --radius: 16px;
+      --shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    header {
+      background: var(--white);
+      box-shadow: var(--shadow);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      border-bottom: 3px solid var(--secondary);
+    }
+
+    header h1 {
+      font-size: 22px;
+      color: var(--primary);
+      margin: 0;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--text);
+      margin-left: 20px;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: var(--primary);
+    }
+
+    section {
+      padding: 60px 10%;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    section h2 {
+      color: var(--primary);
+      border-left: 6px solid var(--secondary);
+      padding-left: 12px;
+      font-size: 24px;
+    }
+
+    /* ===== HOME SECTION ===== */
+    #home {
+      position: relative;
+      background: url('https://cdn.pixabay.com/photo/2017/08/30/07/51/girl-2696947_1280.jpg') no-repeat center/cover;
+      color: #fff;
+      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    .intro {
+      background: rgba(0, 0, 0, 0.55);
+      border-radius: var(--radius);
+      padding: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .intro-text {
+      flex: 1;
+      min-width: 280px;
+    }
+
+    .intro-text h3 {
+      font-size: 30px;
+      margin: 10px 0;
+      color: #fff;
+    }
+
+    .intro-text p {
+      color: #eee;
+      line-height: 1.6;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--secondary);
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: var(--radius);
+      text-decoration: none;
+      margin-top: 16px;
+      transition: background 0.3s;
+      font-weight: 600;
+    }
+
+    .btn:hover {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .profile-pic {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      background: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 600;
+      color: var(--primary);
+      font-size: 40px;
+      box-shadow: var(--shadow);
+    }
+
+    .edu, .proj, .intern, .skill {
+      background: var(--white);
+      margin-top: 20px;
+      padding: 20px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .skills-list span {
+      background: var(--secondary);
+      color: #fff;
+      padding: 8px 14px;
+      border-radius: 25px;
+      font-weight: 500;
+      box-shadow: var(--shadow);
+    }
+
+    footer {
+      background: var(--primary);
+      color: var(--white);
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    footer a {
+      color: var(--secondary);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    @media (max-width: 768px) {
+      .intro {
+        flex-direction: column-reverse;
+        text-align: center;
+      }
+      .profile-pic {
+        margin-bottom: 20px;
+      }
+      header {
+        flex-direction: column;
+      }
+      nav {
+        margin-top: 10px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Kavipriya P</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#internships">Internships</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HOME SECTION -->
+  <section id="home">
+    <div class="intro">
+      <div class="intro-text">
+        <h3>Hi, I'm Kavipriya 👋</h3>
+        <p>
+          B.Tech Artificial Intelligence & Data Science student passionate about developing AI models and intelligent web solutions.  
+          Skilled in Python, HTML, CSS, and data-driven projects. Dedicated to learning and innovation.
+        </p>
+        <a href="Kavipriya_Resume.pdf" class="btn" download>📄 Download Resume</a>
+      </div>
+      <div class="profile-pic">KP</div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <h2>Education</h2>
+    <div class="edu">
+      <p><b>B.Tech, Artificial Intelligence & Data Science</b><br>
+        Arunai Engineering College, Tiruvannamalai (2022–2026)<br>
+        CGPA: 8.36
+      </p>
+    </div>
+    <div class="edu">
+      <p><b>Higher Secondary Education</b><br>
+        Govt Girls Hr. Sec. School, Kanji (2021)<br>
+        Percentage: 85.3%
+      </p>
+    </div>
+    <div class="edu">
+      <p><b>SSLC</b><br>
+        St. Joseph Higher Secondary School, Tiruvannamalai (2019)<br>
+        Percentage: 91.2%
+      </p>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <h2>Skills</h2>
+
+    <div class="skill">
+      <p><b>Technical Skills:</b></p>
+      <div class="skills-list">
+        <span>Python</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>Java</span>
+        <span>Machine Learning</span>
+        <span>Data Analysis</span>
+        <span>Git & GitHub</span>
+        <span>OpenCV</span>
+      </div>
+    </div>
+
+    <div class="skill">
+      <p><b>Soft Skills:</b></p>
+      <div class="skills-list">
+        <span>Communication</span>
+        <span>Teamwork</span>
+        <span>Leadership</span>
+        <span>Problem-Solving</span>
+        <span>Time Management</span>
+        <span>Adaptability</span>
+        <span>Creativity</span>
+        <span>Critical Thinking</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="proj">
+      <h3>Human Posture Estimation</h3>
+      <p>YOLOv5 + Roboflow model trained for live camera posture detection in Python using OpenCV.</p>
+    </div>
+    <div class="proj">
+      <h3>E-commerce Website</h3>
+      <p>Full-stack website (HTML, CSS, JS, Firebase) with product listing, cart, and authentication system.</p>
+    </div>
+    <div class="proj">
+      <h3>Co-op Direct — Agri E-commerce Platform</h3>
+      <p>Developed a platform connecting farmers directly with buyers using Python and MySQL backend.</p>
+    </div>
+  </section>
+
+  <!-- INTERNSHIPS -->
+  <section id="internships">
+    <h2>Internships</h2>
+    <div class="intern">
+      <h3>Meta Taaraka AI Innovation Pvt. Ltd.</h3>
+      <p>AI & Python Internship (July 2025)<br>Worked on AI-based automation and model optimization.</p>
+    </div>
+    <div class="intern">
+      <h3>Intel Unnati Industrial Training Program</h3>
+      <p>Artificial Intelligence (August 2024)<br>Hands-on experience in Generative AI and model deployment.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>
+      Email: <b>pkavi3448@gmail.com</b><br>
+      Phone: <b>+91 9360079703</b><br>
+      Location: Tiruvannamalai, Tamil Nadu, India<br>
+      LinkedIn: <a href="#">linkedin.com/in/kavipriya.p</a><br>
+      GitHub: <a href="#">github.com/kavipriya</a>
+    </p>
+  </section>
+
+  <footer>
+    © 2025 Kavipriya P | Designed with 💙 by Kavipriya
+  </footer>
+</body>
+</html>
+
